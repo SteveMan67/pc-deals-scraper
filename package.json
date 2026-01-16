@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "express": "^5.2.1",
+    "puppeteer": "^24.35.0"
+  },
+  "name": "pc-deals-scraper",
+  "version": "1.0.0",
+  "description": "This is a website that scrapes stores like newegg for deals on PC parts since I want to build a PC.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SteveMan67/pc-deals-scraper.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/SteveMan67/pc-deals-scraper/issues"
+  },
+  "homepage": "https://github.com/SteveMan67/pc-deals-scraper#readme"
+}
