@@ -60,6 +60,12 @@ body {
   padding: 20px;
   border-radius: 15px;
   break-inside: avoid;
+  color: black;
+  text-decoration: none;
+}
+
+.search-result:visited {
+  color: black;
 }
 
 .search-result img {
@@ -78,4 +84,22 @@ body {
 .search-result h3 {
   font-weight: 700;
   font-size: 17px;
+}
+
+.filters button {
+  background-color: #69737C;
+  border: none;
+  padding: 10px;
+  color: white;
+  font-family: 'play', monospace;
+  border-radius: 50px;
+  margin: 5px 2px;
+}
+
+.quick-filters {
+  display: flex;
+  flex-direction: row;
+  box-sizing: border-box;
+  padding: 20px;
+  flex-wrap: wrap;
 }
